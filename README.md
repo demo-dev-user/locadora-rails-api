@@ -1,2 +1,9 @@
-# locadora-rails-api
-API de locadora de filmes em Rails com sistema de pontos por categoria
+# Locadora Rails API
+
+API de locadora de filmes em Ruby on Rails.
+
+## Executar
+
+```
+docker-compose up --build
+```
